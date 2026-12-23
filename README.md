@@ -25,3 +25,8 @@ El script limpia los datos, resume variables numéricas y guarda gráficas en `f
 
 ## Fuente
 Archivo proporcionado en Moodle: `ds_inquilinos_v3.csv`, conservado con el nombre `ds_inquilinos_ruido.csv` para seguir la estructura solicitada en la guía de la Unidad 3.
+
+
+## Pregunta 21: Análisis del presupuesto de renta
+
+Se agregó un análisis de la renta mediana según el nivel educativo de los inquilinos. Los resultados se representan mediante una gráfica para facilitar la comparación entre categorías.
