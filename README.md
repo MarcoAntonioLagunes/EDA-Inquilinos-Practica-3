@@ -30,3 +30,4 @@ Archivo proporcionado en Moodle: `ds_inquilinos_v3.csv`, conservado con el nombr
 ## Pregunta 21: Análisis del presupuesto de renta
 
 Se agregó un análisis de la renta mediana según el nivel educativo de los inquilinos. Los resultados se representan mediante una gráfica para facilitar la comparación entre categorías.Practica 3: Pull Request de pregunta 21 fusionado.
+Proyecto EDA de inquilinos finalizado para la Practica 3.
